@@ -1,0 +1,14 @@
+name: Read publication metadata
+on:
+  workflow_dispatch:
+jobs:
+  read-metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out homepage
+        uses: actions/checkout@v4
+      - name: Print publication front matter
+        run: |
+          cat _publications/2025-06-01-ipsum-lorem-all-you-need.md
+          cat _publications/2025-06-20-llm-adaptive-learning.md
+          cat _publications/2025-07-01-optimizing-llms-contextual-reasoning.md
